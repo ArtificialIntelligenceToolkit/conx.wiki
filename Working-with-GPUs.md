@@ -19,6 +19,7 @@ During installation, select to have anaconda added to your path. That will add s
 ```shell
 export PATH="/home/dblank/anaconda3/bin:$PATH"
 ```
+You'll either want to log out of your terminal and log back in, or `source ~/.bashrc` to get your updated path.
 
 3. Update Anaconda:
 
