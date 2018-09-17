@@ -38,7 +38,7 @@ conda create --name tf-gpu
 5. Activate the environment:
 
 ```shell
-conda create --name tf-gpu
+source activate tf-gpu
 ```
 
 6. Install TensorFlow with support for GPUs:
